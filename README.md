@@ -1,7 +1,7 @@
 # DockVPN (in active development)
 
 <p align="center">
-  <img src="https://dockvpn.com/images/dock_banner_image.webp" alt="DockVPN banner" width="900" />
+  <img src="https://dockvpn.com/product/banner_2.1.1.webp" alt="DockVPN banner" width="800" />
 </p>
 
 ## Project status (security hold)
@@ -27,13 +27,14 @@ That means:
 
 <p align="center">
   <img src="https://dockvpn.com/images/cafe_no_bg.webp" alt="Cafe" width="180" />
-  <img src="https://dockvpn.com/images/dock_vpn_hero_w400.webp" alt="Dock" width="180" />
+  <img src="https://dockvpn.com/product/dockvpn_no_background.png" alt="Dock" width="180" />
   <img src="https://dockvpn.com/images/simpsons_no_bg_4k.webp" alt="Your house" width="180" />
 </p>
 
 ---
 
 ## How it works (general flow)
+<img src="https://dockvpn.com/product/360_spin_800.gif" alt="DockVPN device 360° view" width="180" />
 
 DockVPN is built around three roles:
 
