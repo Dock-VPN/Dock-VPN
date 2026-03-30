@@ -4,10 +4,6 @@
   <img src="https://dockvpn.com/images/dock_banner_image.webp" alt="DockVPN banner" width="900" />
 </p>
 
-<p align="center">
-  <img src="https://dockvpn.com/images/dock_vpn_hero.webp" alt="DockVPN device" width="520" />
-</p>
-
 ## Project status (security hold)
 
 This repository is **intentionally kept hidden / in-development** while **security audits** are performed across the codebase.
@@ -19,7 +15,7 @@ DockVPN is **based on [NetBird](https://netbird.io/)** (WireGuard®-based mesh n
 
 ---
 
-## What DockVPN is (in plain English)
+## What DockVPN is
 
 DockVPN is a **home VPN**: instead of sending your traffic through a random shared VPN server, it routes your internet traffic **through your own home network** (via a small device or Linux machine you control).
 
@@ -101,9 +97,9 @@ DockVPN aims for:
 
 ---
 
-## Repository layout (at a glance)
+## Repository layout
 
-If you’re exploring the code:
+If you’re exploring the code (once it's available):
 
 ```text
 server/          VPS install + backend services
